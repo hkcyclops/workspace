@@ -1,7 +1,7 @@
 window.DAHSING_RATES = {
-  "hibor": 4.0102,
+  "hibor": 4.208,
   "prime": 5.375,
-  "hiborUpdated": "2026/12/21",
+  "hiborUpdated": "2026/12/22",
   "primeUpdated": "2026/12/21",
-  "fetchedAt": "2026-12-21T11:24:10.807Z"
+  "fetchedAt": "2026-12-22T10:55:42.882Z"
 };
